@@ -1,0 +1,32 @@
+{
+  "name": "luckybase",
+  "version": "0.0.1",
+  "description": "Base bot WhatsApp modern, full modular, simple configuration and faster",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "BOT",
+    "WA",
+    "LuckyArchz"
+  ],
+  "author": "LuckyArchz",
+  "license": "MIT",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@hapi/boom": "^10.0.1",
+    "axios": "^1.13.2",
+    "better-sqlite3": "^12.4.6",
+    "cheerio": "^1.1.2",
+    "fluent-ffmpeg": "^2.1.3",
+    "form-data": "^4.0.5",
+    "jimp": "^0.16.1",
+    "lru-cache": "^11.2.2",
+    "node-webpmux": "^3.2.1",
+    "pino": "^10.1.0",
+    "wa-sticker-formatter": "^4.4.4",
+    "wileys": "^0.4.2"
+  }
+}
